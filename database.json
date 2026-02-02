@@ -1,0 +1,1087 @@
+{
+  "users": [
+    {
+      "id": "1706812345678",
+      "username": "player1",
+      "password": "hashed_password",
+      "realBalance": 1000,
+      "demoBalance": 50000,
+      "depositTier": 1000,
+      "gamesPlayed": 5,
+      "withdrawalUnlocked": false
+    },
+    {
+      "id": "1770044322204",
+      "phone": "07082592946",
+      "username": "Sage",
+      "password": "$2b$10$69hQwqD1V48Zklc3E2SUoeV./8CHtyiP4qVlMoGpBSTXuoGYNgJxu",
+      "realBalance": 47900,
+      "demoBalance": 261550,
+      "depositTier": 5000,
+      "demoBonus": 250000,
+      "currentBalanceMode": "real",
+      "totalStakedReal": 7950,
+      "totalStakedDemo": 1500,
+      "totalWonReal": 50850,
+      "totalWonDemo": 13050,
+      "bankName": "",
+      "accountName": "",
+      "accountNumber": "",
+      "withdrawalUnlocked": false,
+      "gamesPlayed": 47,
+      "createdAt": "2026-02-02T14:58:42.204Z",
+      "lastGamePlayed": "2026-02-02T17:09:08.253Z"
+    },
+    {
+      "id": "admin-1770052579051-admin",
+      "phone": "0000000000",
+      "username": "admin",
+      "password": "$2b$10$LTbFu3.GRZGwHIWp49Uone99Ryiuv4irmmg4Oh5BfnfHyTtPixXPW",
+      "realBalance": 0,
+      "demoBalance": 0,
+      "depositTier": null,
+      "demoBonus": 0,
+      "currentBalanceMode": "demo",
+      "totalStakedReal": 0,
+      "totalStakedDemo": 0,
+      "totalWonReal": 0,
+      "totalWonDemo": 0,
+      "bankName": "",
+      "accountName": "",
+      "accountNumber": "",
+      "withdrawalUnlocked": false,
+      "gamesPlayed": 0,
+      "isAdmin": true,
+      "adminRole": "Main Admin",
+      "createdAt": "2026-02-02T17:16:19.051Z"
+    },
+    {
+      "id": "admin-1770052579395-manager",
+      "phone": "0000000001",
+      "username": "manager",
+      "password": "$2b$10$01cmLqFk0RuDW/hAmcU/U.YvfkRAtpEMbSOpRdp20xl46JeU/rsxe",
+      "realBalance": 0,
+      "demoBalance": 0,
+      "depositTier": null,
+      "demoBonus": 0,
+      "currentBalanceMode": "demo",
+      "totalStakedReal": 0,
+      "totalStakedDemo": 0,
+      "totalWonReal": 0,
+      "totalWonDemo": 0,
+      "bankName": "",
+      "accountName": "",
+      "accountNumber": "",
+      "withdrawalUnlocked": false,
+      "gamesPlayed": 0,
+      "isAdmin": true,
+      "adminRole": "Manager",
+      "createdAt": "2026-02-02T17:16:19.395Z"
+    },
+    {
+      "id": "admin-1770052579810-support",
+      "phone": "0000000002",
+      "username": "support",
+      "password": "$2b$10$eG2fBp1mphWgRr6knY4gkewGZge5tMJzX7MgMFYGHdB5qkhVOOATm",
+      "realBalance": 0,
+      "demoBalance": 0,
+      "depositTier": null,
+      "demoBonus": 0,
+      "currentBalanceMode": "demo",
+      "totalStakedReal": 0,
+      "totalStakedDemo": 0,
+      "totalWonReal": 0,
+      "totalWonDemo": 0,
+      "bankName": "",
+      "accountName": "",
+      "accountNumber": "",
+      "withdrawalUnlocked": false,
+      "gamesPlayed": 0,
+      "isAdmin": true,
+      "adminRole": "Support",
+      "createdAt": "2026-02-02T17:16:19.811Z"
+    }
+  ],
+  "games": [
+    {
+      "id": "1770044371112",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        300,
+        300,
+        150,
+        300,
+        450,
+        300,
+        450,
+        450,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T14:59:31.112Z"
+    },
+    {
+      "id": "1770044375616",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1350,
+      "result": "win",
+      "gridValues": [
+        450,
+        300,
+        750,
+        450,
+        450,
+        600,
+        450,
+        600,
+        600
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T14:59:35.616Z"
+    },
+    {
+      "id": "1770044382248",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1350,
+      "result": "win",
+      "gridValues": [
+        450,
+        600,
+        450,
+        600,
+        300,
+        600,
+        450,
+        750,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T14:59:42.248Z"
+    },
+    {
+      "id": "1770044387386",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        150,
+        300,
+        600,
+        750,
+        450,
+        300,
+        150,
+        300,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T14:59:47.386Z"
+    },
+    {
+      "id": "1770044400541",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        450,
+        300,
+        600,
+        300,
+        150,
+        300,
+        300,
+        750,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:00:00.541Z"
+    },
+    {
+      "id": "1770047280504",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        300,
+        300,
+        450,
+        300,
+        300,
+        450,
+        300,
+        150,
+        450
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:48:00.504Z"
+    },
+    {
+      "id": "1770047288706",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        300,
+        300,
+        300,
+        750,
+        600,
+        300,
+        600,
+        300,
+        150
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:48:08.706Z"
+    },
+    {
+      "id": "1770047293733",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 2250,
+      "result": "win",
+      "gridValues": [
+        750,
+        150,
+        600,
+        750,
+        600,
+        750,
+        750,
+        750,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:48:13.733Z"
+    },
+    {
+      "id": "1770047300297",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 2250,
+      "result": "win",
+      "gridValues": [
+        300,
+        150,
+        750,
+        750,
+        750,
+        300,
+        600,
+        750,
+        150
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:48:20.297Z"
+    },
+    {
+      "id": "1770047303455",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        450,
+        300,
+        300,
+        750,
+        450,
+        300,
+        300,
+        300,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:48:23.455Z"
+    },
+    {
+      "id": "1770047312301",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        300,
+        750,
+        450,
+        300,
+        450,
+        300,
+        300,
+        150,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:48:32.301Z"
+    },
+    {
+      "id": "1770047888216",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1350,
+      "result": "win",
+      "gridValues": [
+        450,
+        450,
+        750,
+        600,
+        150,
+        450,
+        750,
+        150,
+        450
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:58:08.216Z"
+    },
+    {
+      "id": "1770047897245",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1350,
+      "result": "win",
+      "gridValues": [
+        450,
+        450,
+        450,
+        750,
+        600,
+        600,
+        150,
+        450,
+        450
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:58:17.245Z"
+    },
+    {
+      "id": "1770047906273",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1800,
+      "result": "win",
+      "gridValues": [
+        750,
+        150,
+        600,
+        750,
+        600,
+        600,
+        450,
+        750,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:58:26.273Z"
+    },
+    {
+      "id": "1770047916935",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 2250,
+      "result": "win",
+      "gridValues": [
+        750,
+        750,
+        150,
+        750,
+        300,
+        450,
+        750,
+        300,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:58:36.935Z"
+    },
+    {
+      "id": "1770047924939",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1800,
+      "result": "win",
+      "gridValues": [
+        450,
+        600,
+        300,
+        600,
+        600,
+        600,
+        150,
+        450,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:58:44.939Z"
+    },
+    {
+      "id": "1770047932942",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1350,
+      "result": "win",
+      "gridValues": [
+        450,
+        750,
+        450,
+        450,
+        750,
+        150,
+        750,
+        600,
+        450
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:58:52.942Z"
+    },
+    {
+      "id": "1770047938877",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1800,
+      "result": "win",
+      "gridValues": [
+        300,
+        450,
+        450,
+        750,
+        750,
+        600,
+        600,
+        600,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:58:58.877Z"
+    },
+    {
+      "id": "1770047945900",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1800,
+      "result": "win",
+      "gridValues": [
+        300,
+        750,
+        150,
+        600,
+        150,
+        300,
+        600,
+        750,
+        600
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:59:05.900Z"
+    },
+    {
+      "id": "1770047952072",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 450,
+      "result": "win",
+      "gridValues": [
+        450,
+        600,
+        150,
+        150,
+        750,
+        150,
+        750,
+        450,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:59:12.072Z"
+    },
+    {
+      "id": "1770047957237",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1350,
+      "result": "win",
+      "gridValues": [
+        450,
+        750,
+        450,
+        450,
+        150,
+        450,
+        300,
+        150,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:59:17.237Z"
+    },
+    {
+      "id": "1770047962327",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 2250,
+      "result": "win",
+      "gridValues": [
+        750,
+        450,
+        150,
+        300,
+        750,
+        750,
+        600,
+        600,
+        150
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T15:59:22.327Z"
+    },
+    {
+      "id": "1770048749559",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        150,
+        300,
+        300,
+        300,
+        750,
+        450,
+        300,
+        300,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:12:29.559Z"
+    },
+    {
+      "id": "1770048761867",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1350,
+      "result": "win",
+      "gridValues": [
+        150,
+        600,
+        450,
+        750,
+        450,
+        450,
+        450,
+        150,
+        450
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:12:41.867Z"
+    },
+    {
+      "id": "1770049111740",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1800,
+      "result": "win",
+      "gridValues": [
+        300,
+        450,
+        150,
+        600,
+        600,
+        450,
+        150,
+        600,
+        600
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:18:31.740Z"
+    },
+    {
+      "id": "1770049599127",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 450,
+      "result": "win",
+      "gridValues": [
+        150,
+        750,
+        300,
+        300,
+        300,
+        150,
+        300,
+        150,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:26:39.127Z"
+    },
+    {
+      "id": "1770049602132",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        600,
+        300,
+        150,
+        450,
+        450,
+        600,
+        300,
+        300,
+        150
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:26:42.132Z"
+    },
+    {
+      "id": "1770049651099",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 450,
+      "result": "win",
+      "gridValues": [
+        750,
+        150,
+        150,
+        450,
+        150,
+        600,
+        300,
+        600,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:27:31.099Z"
+    },
+    {
+      "id": "1770050035071",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        300,
+        450,
+        450,
+        150,
+        450,
+        150,
+        300,
+        300,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:33:55.071Z"
+    },
+    {
+      "id": "1770050037769",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1800,
+      "result": "win",
+      "gridValues": [
+        600,
+        750,
+        600,
+        600,
+        600,
+        600,
+        300,
+        300,
+        600
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:33:57.769Z"
+    },
+    {
+      "id": "1770050042535",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        600,
+        450,
+        300,
+        300,
+        150,
+        300,
+        150,
+        300,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:34:02.535Z"
+    },
+    {
+      "id": "1770050045747",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 450,
+      "result": "win",
+      "gridValues": [
+        450,
+        300,
+        600,
+        450,
+        600,
+        150,
+        450,
+        150,
+        150
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:34:05.747Z"
+    },
+    {
+      "id": "1770050461236",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 0,
+      "result": "loss",
+      "gridValues": [
+        150,
+        600,
+        600,
+        750,
+        450,
+        300,
+        450,
+        150,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:41:01.236Z"
+    },
+    {
+      "id": "1770050463055",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1800,
+      "result": "win",
+      "gridValues": [
+        750,
+        600,
+        750,
+        600,
+        150,
+        450,
+        600,
+        600,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:41:03.055Z"
+    },
+    {
+      "id": "1770050465137",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1800,
+      "result": "win",
+      "gridValues": [
+        600,
+        150,
+        600,
+        150,
+        450,
+        300,
+        600,
+        600,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:41:05.137Z"
+    },
+    {
+      "id": "1770050468278",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        300,
+        600,
+        150,
+        750,
+        450,
+        150,
+        450,
+        300,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:41:08.278Z"
+    },
+    {
+      "id": "1770050473971",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        600,
+        300,
+        300,
+        450,
+        450,
+        750,
+        750,
+        750,
+        300
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:41:13.971Z"
+    },
+    {
+      "id": "1770050480971",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 900,
+      "result": "win",
+      "gridValues": [
+        150,
+        300,
+        450,
+        750,
+        300,
+        300,
+        300,
+        750,
+        600
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:41:20.971Z"
+    },
+    {
+      "id": "1770050701797",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 450,
+      "result": "win",
+      "gridValues": [
+        750,
+        150,
+        150,
+        300,
+        600,
+        600,
+        150,
+        150,
+        600
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:45:01.797Z"
+    },
+    {
+      "id": "1770050709183",
+      "userId": "1770044322204",
+      "stake": 500,
+      "winAmount": 4500,
+      "result": "win",
+      "gridValues": [
+        500,
+        1500,
+        1500,
+        1500,
+        2500,
+        1000,
+        2000,
+        1500,
+        1500
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:45:09.183Z"
+    },
+    {
+      "id": "1770050716098",
+      "userId": "1770044322204",
+      "stake": 500,
+      "winAmount": 4500,
+      "result": "win",
+      "gridValues": [
+        1500,
+        2500,
+        2000,
+        2000,
+        2000,
+        500,
+        1500,
+        1500,
+        500
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:45:16.098Z"
+    },
+    {
+      "id": "1770051356343",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 450,
+      "result": "win",
+      "gridValues": [
+        150,
+        150,
+        450,
+        450,
+        150,
+        450,
+        750,
+        450,
+        150
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:55:56.343Z"
+    },
+    {
+      "id": "1770051366664",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 2250,
+      "result": "win",
+      "gridValues": [
+        300,
+        750,
+        300,
+        750,
+        750,
+        450,
+        450,
+        600,
+        600
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T16:56:06.664Z"
+    },
+    {
+      "id": "1770051811945",
+      "userId": "1770044322204",
+      "stake": 150,
+      "winAmount": 1350,
+      "result": "win",
+      "gridValues": [
+        750,
+        450,
+        750,
+        750,
+        750,
+        300,
+        450,
+        450,
+        750
+      ],
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T17:03:31.945Z"
+    },
+    {
+      "id": "1770051867378",
+      "userId": "1770044322204",
+      "stake": 150,
+      "mode": "real",
+      "winAmount": 150,
+      "result": "win",
+      "gridValues": [
+        150,
+        450,
+        450,
+        150,
+        150,
+        300,
+        300,
+        150,
+        150
+      ],
+      "newBalance": 46900,
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T17:04:27.378Z"
+    },
+    {
+      "id": "1770052142311",
+      "userId": "1770044322204",
+      "stake": 1000,
+      "mode": "real",
+      "winAmount": 2000,
+      "result": "win",
+      "gridValues": [
+        3000,
+        3000,
+        3000,
+        2000,
+        2000,
+        1000,
+        2000,
+        1000,
+        2000
+      ],
+      "newBalance": 47900,
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T17:09:02.311Z"
+    },
+    {
+      "id": "1770052148253",
+      "userId": "1770044322204",
+      "stake": 1000,
+      "mode": "real",
+      "winAmount": 1000,
+      "result": "win",
+      "gridValues": [
+        1000,
+        1000,
+        1000,
+        1000,
+        3000,
+        2000,
+        3000,
+        3000,
+        2000
+      ],
+      "newBalance": 47900,
+      "scratchCount": 0,
+      "createdAt": "2026-02-02T17:09:08.253Z"
+    }
+  ],
+  "withdrawals": [],
+  "deposits": [
+    {
+      "id": "1770046377344",
+      "userId": "1770044322204",
+      "username": "Sage",
+      "amount": 5000,
+      "paymentProof": "Bank Transfer - Awaiting verification",
+      "status": "approved",
+      "createdAt": "2026-02-02T15:32:57.344Z",
+      "approvedAt": "2026-02-02T15:47:45.302Z",
+      "adminNotes": "Approved by admin"
+    }
+  ],
+  "settings": {
+    "audioEnabled": true
+  },
+  "admins": [
+    {
+      "username": "admin",
+      "password": "admin123",
+      "name": "Main Admin"
+    },
+    {
+      "username": "manager",
+      "password": "manager123",
+      "name": "Manager"
+    },
+    {
+      "username": "support",
+      "password": "support123",
+      "name": "Support"
+    }
+  ]
+}
